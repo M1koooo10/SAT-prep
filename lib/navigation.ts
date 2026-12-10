@@ -1,0 +1,16 @@
+export const pages: Record<string, [string, string, string]> = {
+  dashboard: ["Dashboard", "Обзор", "Шолу"],
+  plan: ["Study Plan", "Учебный план", "Оқу жоспары"],
+  math: ["SAT Math", "Математика", "Математика"],
+  reading: ["Reading & Writing", "Чтение и письмо", "Оқу және жазу"],
+  bank: ["Question Bank", "Банк заданий", "Сұрақтар қоры"],
+  tests: ["Practice Tests", "Практические тесты", "Жаттығу тесттері"],
+  mock: ["Mock Exams", "Пробные экзамены", "Сынақ емтихандары"],
+  tutor: ["AI Tutor", "ИИ-репетитор", "ЖИ көмекшісі"],
+  mistakes: ["Mistake Notebook", "Работа над ошибками", "Қателер дәптері"],
+  vocabulary: ["Vocabulary Lab", "Словарь", "Сөздік"],
+  formulas: ["Formula Lab", "Формулы", "Формулалар"],
+  analytics: ["Analytics", "Аналитика", "Талдау"],
+  achievements: ["Achievements", "Достижения", "Жетістіктер"],
+  settings: ["Settings", "Настройки", "Баптаулар"],
+};
