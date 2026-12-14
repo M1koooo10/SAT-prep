@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "seed:sql": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed.mjs",
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint .",
@@ -13,31 +14,33 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.90.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "katex": "^0.16.22",
+    "lucide-react": "^0.577.0",
+    "motion": "^12.0.0",
     "next": "^16.2.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "lucide-react": "^0.577.0",
-    "katex": "^0.16.22",
-    "zod": "^4.0.0",
-    "motion": "^12.0.0",
     "recharts": "^3.0.0",
-    "@supabase/supabase-js": "^2.90.0",
-    "class-variance-authority": "^0.7.1",
     "tailwind-merge": "^3.0.0",
-    "clsx": "^2.1.1"
+    "zod": "^4.0.0"
   },
   "devDependencies": {
-    "typescript": "~5.9.3",
+    "@electric-sql/pglite": "^0.6.3",
+    "@playwright/test": "^1.56.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/katex": "^0.16",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@types/katex": "^0.16",
     "eslint": "^9",
     "eslint-config-next": "^16.2.0",
-    "vitest": "^4",
-    "@playwright/test": "^1.56.0",
+    "postcss": "^8",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4",
-    "@tailwindcss/postcss": "^4",
-    "postcss": "^8"
+    "typescript": "~5.9.3",
+    "vitest": "^4"
   }
 }
