@@ -1,5 +1,7 @@
 # SAT Studio
 
+**[Open SAT Studio](https://sat-prep-sandy.vercel.app)**
+
 **Your Path to 1600.** SAT Studio is an independent Digital SAT preparation app. The guest workspace includes 173 original questions, 40 lessons, 24 formula entries, 16 vocabulary cards, timed adaptive exams and a mistake notebook. A new learner starts with an empty activity history.
 
 ## Run locally
